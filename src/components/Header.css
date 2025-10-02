@@ -1,0 +1,69 @@
+.header {
+  position: relative;
+  text-align: center;
+  padding: 6rem 2rem 4rem 2rem;
+  color: #fff;
+  overflow: hidden;
+  min-height: 80vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.header-video-simulated {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-size: cover;
+  background-position: center;
+  filter: brightness(50%);
+  z-index: 0;
+}
+
+.header-content {
+  position: relative;
+  z-index: 1;
+  max-width: 900px;
+}
+
+/* Títulos e linha */
+.header-title {
+  font-size: 3rem;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+  color: #FA9805;
+  line-height: 1.3;
+}
+
+.header-subtitle {
+  font-size: 1.2rem;
+  font-weight: 400;
+  color: #fff; /* Mais contraste com imagem real */
+  margin-bottom: 1.5rem;
+}
+
+.header-line {
+  width: 180px;
+  height: 4px;
+  background: #FA9805;
+  margin: 1.2rem auto 0 auto;
+  border-radius: 2px;
+}
+
+/* Responsivo */
+@media (max-width: 768px) {
+  .header-title {
+    font-size: 1.8rem;
+  }
+
+  .header-subtitle {
+    font-size: 1rem;
+  }
+
+  .header-line {
+    width: 50px;
+    height: 3px;
+  }
+}

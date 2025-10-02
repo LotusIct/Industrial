@@ -1,0 +1,36 @@
+.sobre {
+  padding: 6rem 8%;
+  background:#e2e6ec; /* fundo claro e neutro */
+  color: #053D68;
+  text-align: left;
+  text-align: justify;
+  border-radius: 12px;
+  margin: auto;
+}
+.sobre-container{
+    max-width: 900px;
+    margin: auto;
+}
+
+.sobre h2 {
+  font-size: 2.2rem;
+  margin-bottom: 1rem;
+  color: #053D68;
+  font-weight: 700;
+}
+
+.sobre p {
+  font-size: 1.1rem;
+  line-height: 1.6;
+  color: #29323a;
+}
+
+/* Responsivo */
+@media (max-width: 768px) {
+  .sobre h2 {
+    font-size: 1.8rem;
+  }
+  .sobre p {
+    font-size: 1rem;
+  }
+}

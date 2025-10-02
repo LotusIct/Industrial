@@ -1,0 +1,52 @@
+.footer {
+  background-color: #053D68; /* azul escuro da paleta */
+  color: #fff;
+  padding: 3rem 2rem 1rem 2rem;
+  text-align: center;
+  font-family: 'Arial', sans-serif;
+}
+
+.footer-container {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.footer-title {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #FA9805; /* destaque laranja */
+  margin-bottom: 1rem;
+}
+
+.footer-text {
+  font-size: 1rem;
+  color: #fff;
+  line-height: 1.8;
+}
+
+.footer-text a {
+  color: #4EA1E0; /* azul claro da paleta */
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.footer-text a:hover {
+  color: #FA9805; /* laranja destaque ao passar o mouse */
+}
+
+.footer-copy {
+  margin-top: 2rem;
+  font-size: 0.85rem;
+  color: #9A896F; /* neutro da paleta */
+}
+
+/* Responsivo */
+@media (max-width: 768px) {
+  .footer-title {
+    font-size: 1.3rem;
+  }
+
+  .footer-text {
+    font-size: 0.9rem;
+  }
+}

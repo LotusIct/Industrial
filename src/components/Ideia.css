@@ -1,0 +1,70 @@
+.ideia {
+  padding: 6rem 8%;
+  background:#f0f0f0; /* branco neutro */
+  color: #FA9805;
+  text-align: left;
+  text-align: justify;
+  border-radius: 12px;
+  margin: auto;
+  position: relative; /* para posicionar a bolinha */
+}
+.section-ideia{
+    margin: auto;
+    max-width: 900px;
+}
+.ideia h2 {
+  font-size: 2.2rem;
+  margin-bottom: 1rem;
+  font-weight: 700;
+}
+
+.ideia p {
+  font-size: 1.1rem;
+  line-height: 1.6;
+  color: #37434E;
+}
+
+/* Bolinha de interrogação animada */
+.ideia-icon {
+  position: absolute;
+  top: 4rem;
+  right: 15rem;
+  width: 80px;
+  height: 80px;
+  background: #FA9805;
+  color: #fff;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  font-size: 2rem;
+  animation: float 2s ease-in-out infinite;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
+
+/* Animação subindo e descendo */
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+/* Responsivo */
+@media (max-width: 768px) {
+  .ideia h2 {
+    font-size: 1.8rem;
+  }
+  .ideia p {
+    font-size: 1rem;
+  }
+
+  .ideia-icon {
+    width: 30px;
+    height: 30px;
+    font-size: 1rem;
+  }
+}
