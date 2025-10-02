@@ -2,9 +2,10 @@ import React from "react";
 import { motion } from "framer-motion";
 import "./Section.css";
 
-const Section = ({ title, description, image, reverse, tag }) => {
+const Section = ({ id,title, description, image, reverse, tag }) => {
   return (
     <motion.section
+    id={id}
       className={`section ${reverse ? "reverse" : ""}`}
       initial={{ opacity: 0, y: 50 }}
       whileInView={{ opacity: 1, y: 0 }}

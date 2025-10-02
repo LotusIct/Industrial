@@ -1,13 +1,14 @@
 import { motion } from "framer-motion";
+import { Link } from "react-scroll";
 import "./Navbar.css";
 
 export default function Navbar() {
   const menu = [
-    { name: "Projeto", href: "#projeto" },
-    { name: "Pesquisa", href: "#pesquisa" },
-    { name: "Produto", href: "#produto" },
-    { name: "Mercado", href: "#mercado" },
-    { name: "Desafios", href: "#desafios" },
+    { name: "Projeto", href: "projeto" },
+    { name: "Pesquisa", href: "pesquisa" },
+    { name: "Produto", href: "produto" },
+    { name: "Mercado", href: "mercado" },
+    { name: "Desafios", href: "desafios" },
   ];
 
   return (
@@ -21,9 +22,16 @@ export default function Navbar() {
         <h1 className="navbar-logo">MicroArome</h1>
         <div className="navbar-menu">
           {menu.map((item) => (
-            <a key={item.name} href={item.href} className="navbar-link">
+            <Link
+              key={item.name}
+              to={item.href}
+              smooth={true}
+              duration={500}
+              offset={-80}
+              className="navbar-link"
+            >
               {item.name}
-            </a>
+            </Link>
           ))}
         </div>
       </div>
