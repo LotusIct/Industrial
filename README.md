@@ -1,70 +1,34 @@
-# Getting Started with Create React App
+# MicroArome — dossiê conceitual
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+Versão React do projeto de portfólio de Michaela Galbiati, preservando o tema histórico de aromas frutais e microbiologia industrial, integrado à abordagem de um dossiê conceitual de leitura crítica. Não representa laboratório, atividade científica, empresa, substância, produto disponível, validação experimental ou oferta comercial.
 
-## Available Scripts
+## Navegação
 
-In the project directory, you can run:
+Treze rotas de conteúdo independentes por hash, com acesso direto em hospedagem estática:
 
-### `npm start`
+- `#/` — índice e apresentação.
+- `#/projeto`, `#/pesquisa`, `#/conceito` — origem, leitura conceitual e ficha de intenção.
+- `#/aplicacoes` — três contextos; detalhe em `#/aplicacoes/ambientes`, `#/aplicacoes/alimentos` e `#/aplicacoes/fragrancias`.
+- `#/comparar` — seleção de 2–3 contextos e três perspectivas: perguntas, delimitação e evidências necessárias. Permite baixar registro TXT e pré-selecionar contexto de uma página de detalhe.
+- `#/mercado`, `#/desafios`, `#/glossario`, `#/sobre` — hipóteses de contexto, perguntas em aberto, glossário buscável e autoria/limites.
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+O comparador organiza textos e perguntas. Não calcula pontuações, rankings, risco, resultado, segurança, eficácia, propriedade ou viabilidade. O arquivo de texto é gerado no navegador; nenhum dado pessoal, envio, coleta ou armazenamento permanente. Não há protocolos, métodos, manipulação de organismos, extração, preparo, formulação, parâmetros, recomendações de uso, orientações médicas ou alegações de benefícios. Não são usadas fontes externas, imagens, músicas, vídeos ou serviços. As composições SVG/CSS são abstratas, não dados científicos. Arquivos históricos permanecem no Git, mas não são carregados na nova experiência.
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+## Desenvolvimento
 
-### `npm test`
+React/CRA e dependências existentes.
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+```sh
+npm ci
+npm start
+CI=true npm test -- --watchAll=false --runInBand
+npm run build
+```
 
-### `npm run build`
+Publique apenas `build/`.
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
-
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
-
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
-
-### `npm run eject`
-
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
-
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
-
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
-
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+- `src/App.js`: conteúdo, rotas, componentes, comparador, glossário.
+- `src/App.css`: interface editorial industrial, responsividade e teclado.
+- `src/index.js`: ponto de entrada.
+- `src/App.test.js`: testes de navegação, comparação e exportação.
+- `public/index.html`: metadados em português.
